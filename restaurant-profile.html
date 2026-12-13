@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171b16">
+  <title>Dar Zayna | Restaurant Marocain</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    h1,h2,h3,.serif { font-family: 'Playfair Display', serif; }
+    .hero-bg {
+      background-image: linear-gradient(90deg,rgba(12,17,12,.82),rgba(12,17,12,.28)),
+      url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=85');
+      background-size: cover; background-position: center;
+    }
+    .food-img { object-fit: cover; }
+    .hide-scrollbar::-webkit-scrollbar { display:none; }
+  </style>
+</head>
+<body class="bg-[#f7f5ef] text-[#25291f]">
+  <header class="absolute z-20 w-full px-5 py-5 sm:px-8">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between">
+      <a href="#" class="text-xl font-bold tracking-wide text-white">DAR <span class="text-[#d9b879]">ZAYNA</span></a>
+      <div class="hidden items-center gap-8 text-sm font-medium text-white/90 md:flex">
+        <a href="#menu" class="hover:text-[#e5c58f]">Notre menu</a>
+        <a href="#histoire" class="hover:text-[#e5c58f]">Notre histoire</a>
+        <a href="#infos" class="hover:text-[#e5c58f]">Nous trouver</a>
+      </div>
+      <a href="#reservation" class="rounded-full bg-[#d9b879] px-4 py-2.5 text-xs font-bold text-[#20251d] transition hover:bg-[#edcf9b] sm:px-5 sm:text-sm">Réserver une table</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-bg flex min-h-[690px] items-end sm:min-h-[740px]">
+      <div class="mx-auto w-full max-w-6xl px-5 pb-20 pt-32 sm:px-8 sm:pb-28">
+        <p class="mb-5 text-xs font-bold uppercase tracking-[.28em] text-[#e6c58b]">Cuisine marocaine · Fait maison</p>
+        <h1 class="max-w-2xl text-5xl font-semibold leading-[1.08] text-white sm:text-7xl">Le goût du Maroc,<br><span class="italic text-[#e6c58b]">à chaque instant.</span></h1>
+        <p class="mt-6 max-w-lg text-sm leading-7 text-white/80 sm:text-base">Une cuisine généreuse, des recettes traditionnelles et une ambiance chaleureuse. Bienvenue chez Dar Zayna.</p>
+        <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+          <a href="#menu" class="rounded-full bg-[#d9b879] px-7 py-3.5 text-center text-sm font-bold text-[#20251d] hover:bg-[#edcf9b]">Découvrir le menu</a>
+          <a href="#reservation" class="rounded-full border border-white/50 px-7 py-3.5 text-center text-sm font-semibold text-white hover:bg-white/10">Réserver maintenant</a>
+        </div>
+        <div class="mt-14 flex flex-wrap gap-x-8 gap-y-3 text-xs text-white/75 sm:text-sm">
+          <span>✦ Produits frais</span><span>✦ Cuisine traditionnelle</span><span>✦ Accueil chaleureux</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="histoire" class="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 md:grid-cols-2 md:items-center md:py-28">
+      <div class="overflow-hidden rounded-[2rem]">
+        <img class="food-img h-[330px] w-full sm:h-[430px]" src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=1000&q=85" alt="Table avec plats à partager">
+      </div>
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[.22em] text-[#9a7843]">Bienvenue chez nous</p>
+        <h2 class="mt-4 text-4xl leading-tight sm:text-5xl">Une table, des saveurs, <span class="italic text-[#9a7843]">une histoire.</span></h2>
+        <p class="mt-6 text-sm leading-7 text-[#6d7066]">Chez Dar Zayna, nous célébrons la richesse de la cuisine marocaine. Du pain tout juste préparé aux plats mijotés avec patience, chaque recette est pensée pour être partagée.</p>
+        <a href="#infos" class="mt-7 inline-flex items-center gap-2 border-b border-[#9a7843] pb-1 text-sm font-bold text-[#6c542f]">Découvrir notre restaurant <span>→</span></a>
+      </div>
+    </section>
+
+    <section id="menu" class="bg-[#eeece3] py-20 sm:py-24">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8">
+        <div class="text-center">
+          <p class="text-xs font-bold uppercase tracking-[.22em] text-[#9a7843]">Préparé avec amour</p>
+          <h2 class="mt-3 text-4xl sm:text-5xl">Les incontournables</h2>
+          <p class="mx-auto mt-4 max-w-md text-sm leading-6 text-[#77796f]">Quelques spécialités à découvrir. Demandez notre carte complète au restaurant.</p>
+        </div>
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="overflow-hidden rounded-3xl bg-white">
+            <img class="food-img h-52 w-full" src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=900&q=85" alt="Tajine marocain">
+            <div class="p-5"><div class="flex items-start justify-between gap-3"><h3 class="text-xl font-semibold">Tajine du chef</h3><span class="text-sm font-bold text-[#9a7843]">85 DH</span></div><p class="mt-2 text-sm leading-6 text-[#77796f]">Cuisson lente, légumes de saison et mélange d'épices maison.</p></div>
+          </article>
+          <article class="overflow-hidden rounded-3xl bg-white">
+            <img class="food-img h-52 w-full" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=85" alt="Couscous">
+            <div class="p-5"><div class="flex items-start justify-between gap-3"><h3 class="text-xl font-semibold">Couscous traditionnel</h3><span class="text-sm font-bold text-[#9a7843]">75 DH</span></div><p class="mt-2 text-sm leading-6 text-[#77796f]">Semoule légère, légumes fondants et bouillon parfumé.</p></div>
+          </article>
+          <article class="overflow-hidden rounded-3xl bg-white">
+            <img class="food-img h-52 w-full" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Grillades">
+            <div class="p-5"><div class="flex items-start justify-between gap-3"><h3 class="text-xl font-semibold">Grillades mixtes</h3><span class="text-sm font-bold text-[#9a7843]">95 DH</span></div><p class="mt-2 text-sm leading-6 text-[#77796f]">Assortiment grillé, salade fraîche et accompagnement.</p></div>
+          </article>
+        </div>
+        <p class="mt-6 text-center text-xs text-[#85867d]">Prix et plats présentés à titre d'exemple — à personnaliser.</p>
+      </div>
+    </section>
+
+    <section id="reservation" class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
+      <div class="rounded-[2rem] bg-[#20271e] px-6 py-10 text-center text-white sm:px-12 sm:py-14">
+        <p class="text-xs font-bold uppercase tracking-[.22em] text-[#e6c58b]">Votre table vous attend</p>
+        <h2 class="mt-4 text-4xl sm:text-5xl">On vous garde une place ?</h2>
+        <p class="mx-auto mt-4 max-w-lg text-sm leading-6 text-white/65">Contactez-nous pour réserver ou pour toute question concernant le menu.</p>
+        <a id="whatsappLink" href="https://wa.me/212600000000?text=Bonjour%20Dar%20Zayna%2C%20je%20souhaite%20r%C3%A9server%20une%20table." target="_blank" rel="noreferrer" class="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-[#d9b879] px-7 py-4 text-sm font-bold text-[#20251d] hover:bg-[#edcf9b]">Réserver sur WhatsApp <span>↗</span></a>
+        <p class="mt-3 text-[11px] text-white/40">Remplacez le numéro WhatsApp par celui du restaurant.</p>
+      </div>
+    </section>
+
+    <section id="infos" class="border-t border-[#e6e2d8] bg-white py-16">
+      <div class="mx-auto grid max-w-6xl gap-9 px-5 sm:px-8 md:grid-cols-3">
+        <div><p class="text-xs font-bold uppercase tracking-[.2em] text-[#9a7843]">Adresse</p><h3 class="mt-3 text-xl">Venez nous voir</h3><p class="mt-2 text-sm leading-6 text-[#77796f]">Mohammedia, Maroc<br>Ajoutez votre adresse exacte ici.</p></div>
+        <div><p class="text-xs font-bold uppercase tracking-[.2em] text-[#9a7843]">Horaires</p><h3 class="mt-3 text-xl">À votre service</h3><p class="mt-2 text-sm leading-6 text-[#77796f]">Tous les jours<br>12:00 – 23:00<br><span class="text-xs">Horaires à confirmer.</span></p></div>
+        <div><p class="text-xs font-bold uppercase tracking-[.2em] text-[#9a7843]">Contact</p><h3 class="mt-3 text-xl">Restons en contact</h3><p class="mt-2 text-sm leading-6 text-[#77796f]">+212 6 00 00 00 00<br>contact@darzayna.ma</p><div class="mt-3 flex gap-4 text-sm font-semibold text-[#80633a]"><a href="#">Instagram ↗</a><a href="#">Facebook ↗</a></div></div>
+      </div>
+      <p class="mx-auto mt-12 max-w-6xl px-5 text-center text-xs text-[#a0a095] sm:px-8">© <span id="year"></span> Dar Zayna. Tous droits réservés.</p>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Update these details with the restaurant's real contact information.
+    const restaurant = {
+      whatsapp: '212600000000',
+      message: 'Bonjour Dar Zayna, je souhaite réserver une table.'
+    };
+    document.getElementById('whatsappLink').href =
+      `https://wa.me/${restaurant.whatsapp}?text=${encodeURIComponent(restaurant.message)}`;
+  </script>
+</body>
+</html>
